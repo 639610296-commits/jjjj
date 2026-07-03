@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>阮门导航</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Microsoft YaHei",sans-serif;
+}
+
+body{
+background:linear-gradient(180deg,#edf5ff,#dcecff,#edf5ff);
+color:#333;
+overflow-x:hidden;
+}
+
+/* 顶部 */
+.header{
+width:95%;
+margin:15px auto;
+padding:15px;
+background:rgba(255,255,255,.55);
+backdrop-filter:blur(20px);
+border-radius:22px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 8px 25px rgba(0,119,255,.15);
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.logo-icon{
+width:58px;
+height:58px;
+border-radius:50%;
+background:#fff;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:28px;
+color:#1e7bff;
+box-shadow:0 5px 15px rgba(0,119,255,.2);
+}
+
+.logo h2{
+font-size:28px;
+color:#1976ff;
+}
+
+.logo p{
+font-size:15px;
+color:#666;
+}
+
+.menu{
+width:55px;
+height:55px;
+border-radius:50%;
+background:#fff;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:24px;
+color:#1f80ff;
+box-shadow:0 5px 15px rgba(0,119,255,.2);
+}
+
+/* ===== Banner（单图模式）===== */
+.banner{
+width:95%;
+margin:auto;
+height:240px;
+border-radius:25px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,119,255,.15);
+}
+
+.banner img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+/* 公告 */
+.notice{
+width:95%;
+margin:18px auto;
+background:rgba(255,255,255,.6);
+border-radius:18px;
+padding:14px;
+display:flex;
+align-items:center;
+box-shadow:0 5px 18px rgba(0,119,255,.15);
+}
+
+.notice-title{
+background:#fff;
+padding:8px 18px;
+border-radius:25px;
+font-weight:bold;
+color:#1976ff;
+margin-right:15px;
+}
+
+.notice-box{
+flex:1;
+overflow:hidden;
+white-space:nowrap;
+}
+
+.notice-text{
+display:inline-block;
+padding-left:100%;
+animation:move 15s linear infinite;
+color:#ff9800;
+font-weight:bold;
+}
+
+@keyframes move{
+0%{transform:translateX(0);}
+100%{transform:translateX(-100%);}
+}
+
+/* 工具 */
+.tools{
+width:95%;
+margin:auto;
+display:flex;
+justify-content:space-around;
+background:rgba(255,255,255,.55);
+padding:20px;
+border-radius:25px;
+box-shadow:0 8px 20px rgba(0,119,255,.15);
+}
+
+.tool{
+text-align:center;
+}
+
+.tool-icon{
+width:70px;
+height:70px;
+border-radius:50%;
+background:#fff;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:28px;
+margin:auto;
+box-shadow:0 5px 15px rgba(0,119,255,.15);
+}
+
+.tool p{
+margin-top:10px;
+}
+
+/* 标题 */
+.title{
+text-align:center;
+font-size:34px;
+font-weight:bold;
+color:#1d7bff;
+margin:30px 0 15px;
+}
+
+.line{
+width:100px;
+height:5px;
+background:#1d7bff;
+margin:auto;
+border-radius:10px;
+}
+
+/* 卡片（重点修复） */
+.cards{
+width:95%;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+padding-bottom:20px;
+}
+
+.card{
+display:block;
+text-decoration:none;
+background:rgba(255,255,255,.65);
+border-radius:20px;
+padding:15px;
+text-align:center;
+box-shadow:0 8px 20px rgba(0,119,255,.15);
+transition:.3s;
+color:#333;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card img{
+width:100%;
+height:120px;
+object-fit:cover;
+border-radius:14px;
+margin-bottom:10px;
+}
+
+.card div{
+font-size:16px;
+font-weight:bold;
+color:#1976ff;
+}
+
+/* 底部 */
+.footer{
+margin:30px 0;
+text-align:center;
+color:#888;
+font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 顶部 -->
+<div class="header">
+  <div class="logo">
+    <div class="logo-icon">阮</div>
+    <div>
+      <h2>阮门导航</h2>
+      <p>官方直营导航</p>
+    </div>
+  </div>
+  <div class="menu">☰</div>
+</div>
+
+<!-- 单图Banner（已取消轮播） -->
+<div class="banner">
+  <img src="https://i.ibb.co/FkVMj0Zz/0-D7-D6682-DFF5-4-F1-C-813-C-73-F07539-C70-C.png">
+</div>
+
+<!-- 公告 -->
+<div class="notice">
+  <div class="notice-title">📢 公告</div>
+  <div class="notice-box">
+    <div class="notice-text">
+      🎉 充值800返388🧧　🎉 充值1000返588🧧　📞 旺旺：550179898
+    </div>
+  </div>
+</div>
+
+<!-- 工具（保留） -->
+<div class="tools">
+  <div class="tool">
+    <div class="tool-icon">✈️</div>
+    <p>Telegram</p>
+  </div>
+  <div class="tool">
+    <div class="tool-icon">👤</div>
+    <p>客服中心</p>
+  </div>
+  <div class="tool">
+    <div class="tool-icon">🎁</div>
+    <p>优惠活动</p>
+  </div>
+  <div class="tool">
+    <div class="tool-icon">📖</div>
+    <p>新手教程</p>
+  </div>
+</div>
+
+<!-- 官方卡片（已替换你的图片） -->
+<div class="title">官方直营</div>
+<div class="line"></div>
+
+<div class="cards">
+
+  <a href="https://20mhy.top" target="_blank" class="card">
+    <img src="https://i.ibb.co/60fZLsJg/IMG-9438.jpg">
+    <div>壹号娱乐</div>
+  </a>
+
+  <a href="https://seh28.top" target="_blank" class="card">
+    <img src="https://i.ibb.co/6RVFN3Ss/IMG-9348.jpg">
+    <div>胜天国际</div>
+  </a>
+
+  <a href="https://shturl.cc/10eCEGt" target="_blank" class="card">
+    <img src="https://i.ibb.co/fz29vPf5/IMG-9393.jpg">
+    <div>聚鑫汇</div>
+  </a>
+
+  <a href="https://zp69z.top" target="_blank" class="card">
+    <img src="https://i.ibb.co/hJhKCnNw/IMG-9482.jpg">
+    <div>征途国际</div>
+  </a>
+
+  <a href="https://21huw.top" target="_blank" class="card">
+    <img src="https://i.ibb.co/CpwJn0Ly/IMG-9485.jpg">
+    <div>汇赢国际</div>
+  </a>
+
+  <a href="https://e69tv.top" target="_blank" class="card">
+    <img src="https://i.ibb.co/wNdp2Dpx/IMG-9484.jpg">
+    <div>龙腾国际</div>
+  </a>
+
+  <a href="https://hl20q.top" target="_blank" class="card">
+    <img src="https://i.ibb.co/B5R9SkDG/IMG-9483.jpg">
+    <div>领航国际</div>
+  </a>
+
+</div>
+
+<!-- 试玩 -->
+<div class="title">试玩模拟</div>
+<div class="line"></div>
+
+<div class="cards">
+  <a href="https://321.ad" target="_blank" class="card">
+    <img src="https://via.placeholder.com/400x200">
+    <div>PG模拟器</div>
+  </a>
+</div>
+
+<!-- 底部 -->
+<div class="footer">
+© 2026 阮门导航 版权所有
+</div>
+
+</body>
+</html>
